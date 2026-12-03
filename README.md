@@ -8,6 +8,9 @@
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="License Badge"/>
   <img src="https://github.com/ClubCedille/trema/actions/workflows/workflows.yml/badge.svg" alt="Workflow Badge"/>
+  <a href="https://argocd.etsmtl.club/applications/trema-shared" target="_blank">
+    <img src="https://argocd.etsmtl.club/api/badge?name=trema-shared&amp;showAppName=true" alt="Argo CD Status"/>
+  </a>
 </p>
 
 ---
